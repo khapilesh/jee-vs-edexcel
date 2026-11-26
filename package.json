@@ -1,0 +1,24 @@
+{
+  "name": "jee-vs-edexcel",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A side-by-side comparison of the JEE syllabus and the Edexcel IAL Maths, Chemistry and Physics syllabus (2027–2028), plus a Chad's Prep video guide.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
